@@ -1,0 +1,202 @@
+/* Лабораторна робота №8. Варіант 66 → макет 6 (Bold). */
+:root {
+    --orange: #ff926b;
+    --dark: #12232a;
+    --text: #3d4a50;
+    --gray-bg: #f8f9fb;
+}
+
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: "Raleway", Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    background: #fff;
+    line-height: 1.5;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; margin: 0; padding: 0; }
+h1, h2, h3, h4, h5, p { margin: 0; }
+
+.container { width: 100%; max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+/* ---------- Кнопки ---------- */
+.btn { display: inline-block; font-size: 14px; cursor: pointer; }
+.btn--pill { padding: 11px 20px; border-radius: 30px; }
+.btn--sm { padding: 7px 16px; font-size: 12px; }
+.btn--orange { background: var(--orange); color: #fff; }
+.btn--black { background: #000; color: #fff; }
+.btn--rect { padding: 13px 20px; border-radius: 3px; }
+
+/* ---------- Навігація ---------- */
+.navbar { background: #fff; }
+.navbar__inner { display: flex; align-items: center; justify-content: space-between; height: 68px; position: relative; }
+.logo { font-weight: 800; font-size: 20px; letter-spacing: -.3px; }
+.logo span { color: var(--orange); }
+
+.menu { display: flex; align-items: center; flex: 1; justify-content: space-between; }
+.menu ul { display: flex; gap: 28px; margin: 0 auto; transform: translateX(-4%); }
+.menu a { font-size: 14px; }
+.menu li a.active { color: var(--orange); }
+.has-arrow::after {
+    content: ""; display: inline-block; width: 5px; height: 5px; margin: 0 0 3px 8px;
+    border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg);
+}
+
+.nav-toggle, .nav-burger { display: none; }
+
+/* ---------- Hero ---------- */
+.hero { background: var(--orange); height: 585px; padding-top: 100px; text-align: center; }
+.hero__text { max-width: 680px; }
+.hero h1 { font-size: 36px; line-height: 1.25; font-weight: 700; color: var(--dark); }
+.hero p { margin: 14px auto 0; max-width: 360px; font-size: 15px; color: var(--dark); }
+.play {
+    display: inline-block; position: relative; width: 56px; height: 56px; margin-top: 22px;
+    background: #fff; border-radius: 50%;
+}
+.play::after {
+    content: ""; position: absolute; left: 22px; top: 18px;
+    border-left: 13px solid #000; border-top: 10px solid transparent; border-bottom: 10px solid transparent;
+}
+
+/* ---------- Мініатюра сайту ---------- */
+.mock-wrap { margin-top: -190px; position: relative; }
+.mock {
+    background: #fff; border-radius: 8px; padding: 18px 44px 0;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, .08);
+    font-family: "Montserrat", Arial, sans-serif;
+}
+.mock__nav { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid #eee; }
+.mock__logo { font-size: 19px; font-weight: 500; }
+.mock__nav ul { display: flex; align-items: center; gap: 22px; }
+.mock__nav a { font-size: 11px; font-weight: 500; }
+.mock__nav a.active { color: var(--orange); }
+
+.mock__hero { position: relative; height: 440px; margin-top: 8px; }
+.mock__bg { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 320px; object-fit: cover; }
+.mock__title { position: absolute; left: 48px; top: 40px; width: 360px; }
+.quote-mark { position: absolute; left: -30px; top: -2px; font-size: 40px; font-weight: 700; }
+.mock__title h2 { font-size: 36px; line-height: 1.2; font-weight: 400; }
+.mock__title h2 strong { font-weight: 700; }
+.author { display: flex; align-items: center; gap: 14px; margin-top: 12px; font-size: 13px; }
+.author img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+
+.quote-box {
+    position: absolute; right: 85px; top: 30px; width: 240px; height: 230px;
+    border: 2px solid #000; padding: 22px 24px; background: rgba(255, 255, 255, .15);
+}
+.quote-box h3 { font-size: 19px; font-weight: 400; margin-bottom: 22px; }
+.quote-box p { font-size: 12px; line-height: 1.6; font-weight: 500; }
+.quote-box__btn {
+    position: absolute; right: -2px; bottom: -2px; background: #000; color: #fff;
+    padding: 14px 16px; font-size: 12px;
+}
+
+.mock__share { display: flex; align-items: center; gap: 10px; padding: 14px 0 18px 0; font-size: 11px; color: #777; }
+.mock__share span { margin-right: 6px; }
+.circle {
+    display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px;
+    border-radius: 50%; background: #ddd; font-size: 11px; font-weight: 700; color: #111;
+}
+
+/* ---------- Блоки з цифрами та брендами ---------- */
+.section-note { text-align: center; font-size: 17px; font-weight: 400; color: var(--text); }
+.stats { margin-top: 90px; }
+.stats__row { display: flex; justify-content: space-around; margin-top: 38px; text-align: center; }
+.stats__row strong { display: block; font-size: 44px; font-weight: 800; line-height: 1.1; }
+.stats__row span { font-size: 14px; color: var(--text); }
+
+.brands { margin-top: 70px; }
+.brands__row { display: flex; justify-content: space-between; align-items: center; margin-top: 36px; color: #9a9a9a; }
+.brand { font-weight: 800; font-size: 22px; letter-spacing: -.5px; }
+.brand--puma { text-transform: uppercase; font-style: italic; }
+.brand--paypal { font-style: italic; }
+.brand--google { font-weight: 400; font-size: 26px; font-family: Arial, sans-serif; }
+
+/* ---------- Зображення + три блоки ---------- */
+.feature { display: grid; grid-template-columns: 1.35fr 1fr; gap: 58px; align-items: start; margin-top: 90px; }
+.feature__img { width: 100%; aspect-ratio: 1 / 1.07; object-fit: cover; border-radius: 4px; box-shadow: 0 24px 40px rgba(0, 0, 0, .1); }
+.feature__item { padding: 27px 27px 28px; border-radius: 3px; margin-bottom: 8px; min-height: 124px; }
+.feature__item--accent { background: var(--orange); }
+.feature__item h5 { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.feature__item p { font-size: 13px; line-height: 1.5; color: #1c2a30; }
+.feature__item:not(.feature__item--accent) { margin-top: 6px; }
+
+/* ---------- Чорний блок ---------- */
+.dark-wrap { margin-top: 28px; background: linear-gradient(to bottom, #fff 0, #fff 58%, var(--gray-bg) 58%); }
+.dark { background: #000; color: #fff; text-align: center; padding: 100px 80px 100px; max-width: 1020px; }
+.dark h3 { max-width: 420px; margin: 0 auto 56px; font-size: 28px; font-weight: 400; line-height: 1.3; }
+.dark__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 72px; text-align: left; }
+.dark__row img { width: 100%; aspect-ratio: 1.24 / 1; object-fit: cover; border-radius: 4px; margin-bottom: 30px; }
+.dark__row h5 { font-size: 14px; font-weight: 800; margin-bottom: 6px; }
+.dark__row p { font-size: 13px; color: #b9b9b9; line-height: 1.5; }
+.dark .btn { margin-top: 56px; }
+
+/* ---------- Сервіси ---------- */
+.services { background: var(--gray-bg); padding: 40px 0 90px; }
+.services h3 { max-width: 420px; margin: 40px auto 60px; text-align: center; font-size: 28px; font-weight: 400; line-height: 1.3; }
+.services__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; align-items: start; }
+.service { text-align: center; padding: 30px 40px; }
+.service img { height: 130px; width: auto; margin: 0 auto 28px; }
+.service h5 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.service p { font-size: 15px; color: var(--text); line-height: 1.5; }
+.service--card { background: #fff; box-shadow: 0 24px 50px rgba(0, 0, 0, .08); margin-top: -40px; padding-bottom: 28px; }
+.learn { display: inline-block; margin-top: 40px; color: var(--orange); font-size: 15px; }
+
+/* ---------- Відгук ---------- */
+.testimonial { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: center; padding-top: 75px; padding-bottom: 90px; max-width: 980px; }
+.testimonial img { width: 100%; aspect-ratio: 1.25 / 1; object-fit: cover; }
+.testimonial blockquote { margin: 0; }
+.testimonial blockquote p { font-size: 20px; font-weight: 700; line-height: 1.4; }
+.testimonial footer { margin-top: 18px; font-size: 14px; }
+
+/* =========================================================
+   Адаптивний дизайн (завдання зі *)
+   ========================================================= */
+@media (max-width: 992px) {
+    .hero { height: auto; padding: 70px 0 230px; }
+    .hero h1 { font-size: 30px; }
+    .mock { padding: 14px 24px 0; }
+    .mock__hero { height: auto; padding-top: 24px; display: flex; flex-direction: column; }
+    .mock__title { order: 1; position: relative; left: auto; top: auto; width: auto; padding-left: 26px; }
+    .quote-mark { left: 0; }
+    .quote-box { order: 2; position: static; width: auto; margin: 20px 0 0; height: auto; padding-bottom: 70px; }
+    .mock__bg { order: 3; position: static; height: 220px; margin-top: 20px; }
+    .feature { grid-template-columns: 1fr; gap: 30px; }
+    .dark { padding: 70px 40px; }
+    .dark__row { gap: 28px; }
+    .services__row { gap: 14px; }
+    .service { padding: 20px 14px; }
+    .testimonial { gap: 40px; }
+}
+
+@media (max-width: 768px) {
+    /* меню згортається у «бургер» */
+    .nav-burger { display: block; width: 34px; height: 28px; cursor: pointer; position: relative; margin-left: auto; z-index: 3; }
+    .nav-burger span, .nav-burger span::before, .nav-burger span::after {
+        content: ""; position: absolute; left: 4px; width: 26px; height: 3px; background: var(--dark); border-radius: 2px;
+    }
+    .nav-burger span { top: 13px; }
+    .nav-burger span::before { left: 0; top: -8px; }
+    .nav-burger span::after { left: 0; top: 8px; }
+    .menu {
+        display: none; position: absolute; left: 0; right: 0; top: 68px; z-index: 2;
+        background: #fff; flex-direction: column; align-items: flex-start; gap: 16px;
+        padding: 16px 20px 22px; box-shadow: 0 12px 24px rgba(0, 0, 0, .1);
+    }
+    .menu ul { flex-direction: column; gap: 14px; margin: 0; transform: none; }
+    .nav-toggle:checked ~ .menu { display: flex; }
+
+    .hero h1 { font-size: 26px; }
+    .mock__nav ul li:not(:last-child) { display: none; }
+    .mock__title h2 { font-size: 28px; }
+    .stats__row { flex-direction: column; gap: 26px; }
+    .brands__row { flex-wrap: wrap; justify-content: center; gap: 18px 32px; }
+    .dark { padding: 56px 22px; }
+    .dark__row { grid-template-columns: 1fr; gap: 34px; }
+    .services__row { grid-template-columns: 1fr; }
+    .service--card { margin-top: 0; }
+    .testimonial { grid-template-columns: 1fr; gap: 28px; padding-top: 50px; }
+    .testimonial blockquote p { font-size: 17px; }
+}

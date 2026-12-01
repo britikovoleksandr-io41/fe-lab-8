@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Лабораторна робота №8: верстка сайту за зразком (варіант 6)">
+    <title>Брітіков О., ІО-41, ЛР8, варіант 66</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Raleway:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== Навігація ===== -->
+    <header class="navbar">
+        <div class="container navbar__inner">
+            <a class="logo" href="#">Bold<span>.</span></a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-burger" aria-label="Меню"><span></span></label>
+
+            <nav class="menu">
+                <ul>
+                    <li><a class="active" href="#">Home</a></li>
+                    <li><a class="has-arrow" href="#">Dropdown</a></li>
+                    <li><a href="#">Inner Page</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+                <a class="btn btn--pill btn--orange" href="#">Free Templates</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+        <div class="container hero__text">
+            <h1>Another cool free template by the fine folks at colorlib</h1>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+            <a class="play" href="#" aria-label="Play"></a>
+        </div>
+    </section>
+
+    <!-- ===== Картка-приклад сайту (мініатюра в браузері) ===== -->
+    <section class="container mock-wrap">
+        <div class="mock">
+            <div class="mock__nav">
+                <span class="mock__logo">Alpha</span>
+                <ul>
+                    <li><a class="active" href="#">Home</a></li>
+                    <li><a class="has-arrow" href="#">Dropdown</a></li>
+                    <li><a href="#">Inner Page</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a class="btn btn--pill btn--black btn--sm" href="#">Visit Colorlib</a></li>
+                </ul>
+            </div>
+
+            <div class="mock__hero">
+                <img class="mock__bg" src="img/arch.jpg" alt="Архітектурне фото">
+                <div class="mock__title">
+                    <span class="quote-mark">“</span>
+                    <h2>Awesome free html template by <strong>Colorlib</strong>.</h2>
+                    <div class="author">
+                        <img src="img/avatar.jpg" alt="Adam Aderson">
+                        <span>Adam Aderson</span>
+                    </div>
+                </div>
+                <div class="quote-box">
+                    <h3>Get Quote</h3>
+                    <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                    <a class="quote-box__btn" href="#">Get a quote</a>
+                </div>
+            </div>
+
+            <div class="mock__share">
+                <span>Share me please!</span>
+                <a class="circle" href="#" aria-label="Facebook">f</a>
+                <a class="circle" href="#" aria-label="Twitter">t</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Досягнення ===== -->
+    <section class="container stats">
+        <h4 class="section-note">Our Achievements</h4>
+        <div class="stats__row">
+            <div><strong>4M+</strong><span>Members</span></div>
+            <div><strong>3K+</strong><span>Likes</span></div>
+            <div><strong>20K+</strong><span>Share</span></div>
+        </div>
+    </section>
+
+    <!-- ===== Бренди ===== -->
+    <section class="container brands">
+        <h4 class="section-note">Leading brands trust Bold for good</h4>
+        <div class="brands__row">
+            <span class="brand brand--adobe">Adobe</span>
+            <span class="brand brand--puma">PUMA</span>
+            <span class="brand brand--google">Google</span>
+            <span class="brand brand--paypal">PayPal</span>
+            <span class="brand brand--adobe">Adobe</span>
+            <span class="brand brand--puma">PUMA</span>
+        </div>
+    </section>
+
+    <!-- ===== Зображення + три блоки тексту ===== -->
+    <section class="container feature">
+        <img class="feature__img" src="img/feature.jpg" alt="Палітра фарб на тарілці">
+        <div class="feature__list">
+            <article class="feature__item feature__item--accent">
+                <h5>Far far away, behind the word mountains</h5>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+            </article>
+            <article class="feature__item">
+                <h5>Far far away, behind the word mountains</h5>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+            </article>
+            <article class="feature__item">
+                <h5>Far far away, behind the word mountains</h5>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== Чорний блок з трьома картками ===== -->
+    <div class="dark-wrap">
+        <section class="container dark">
+            <h3>Far far away Behind the Word Mountains far.</h3>
+            <div class="dark__row">
+                <article>
+                    <img src="img/card1.jpg" alt="Картка 1">
+                    <h5>Far far away Behind the word</h5>
+                    <p>Far far away, behind the word mountains, far from the countries.</p>
+                </article>
+                <article>
+                    <img src="img/card2.jpg" alt="Картка 2">
+                    <h5>Far far away Behind the word</h5>
+                    <p>Far far away, behind the word mountains, far from the countries.</p>
+                </article>
+                <article>
+                    <img src="img/card3.jpg" alt="Картка 3">
+                    <h5>Far far away Behind the word</h5>
+                    <p>Far far away, behind the word mountains, far from the countries.</p>
+                </article>
+            </div>
+            <a class="btn btn--orange btn--rect" href="#">Try it Free</a>
+        </section>
+    </div>
+
+    <!-- ===== Сервіси на сірому фоні ===== -->
+    <section class="services">
+        <div class="container">
+            <h3>Far far away, behind the word mountains</h3>
+            <div class="services__row">
+                <article class="service">
+                    <img src="img/ill1.svg" alt="">
+                    <h5>Far far away, behind the word mountains, far from the countries</h5>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+                </article>
+                <article class="service service--card">
+                    <img src="img/ill2.svg" alt="">
+                    <h5>Far far away, behind the word mountains, far from the countries</h5>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+                    <a class="learn" href="#">Learn more</a>
+                </article>
+                <article class="service">
+                    <img src="img/ill3.svg" alt="">
+                    <h5>Far far away, behind the word mountains, far from the countries</h5>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Відгук ===== -->
+    <section class="container testimonial">
+        <img src="img/quote.jpg" alt="Фото автора відгуку">
+        <blockquote>
+            <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean. A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country“</p>
+            <footer><em>Kayla Bryant</em><br>Socia Media Manager, Digital App</footer>
+        </blockquote>
+    </section>
+
+</body>
+</html>
